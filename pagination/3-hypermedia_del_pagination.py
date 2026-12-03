@@ -53,10 +53,9 @@ class Server:
                 data.append(indexed_dataset[position])
             position += 1
 
-        next_index = position if position < dataset_length else None
         return {
             "index": index,
             "data": data,
             "page_size": len(data),
-            "next_index": next_index,
+            "next_index": position,
         }
